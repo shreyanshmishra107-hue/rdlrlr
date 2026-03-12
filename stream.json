@@ -1,0 +1,12 @@
+{
+  "streams": [
+    {
+      "name": "Match 1",
+      "url": "https://example.com/stream1"
+    },
+    {
+      "name": "Match 2",
+      "url": "https://example.com/stream2"
+    }
+  ]
+}
